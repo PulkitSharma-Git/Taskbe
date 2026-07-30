@@ -24,6 +24,9 @@ const authMiddleware = (req, res, next) => {
     }
     next();
 };
+app.get("/", (_req, res) => {
+    res.json({ status: "ok", message: "Backend API is running." });
+});
 app.get("/health", (_req, res) => {
     res.json({ status: "ok" });
 });
