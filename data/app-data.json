@@ -1,0 +1,99 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "username": "maria",
+      "email": "maria@example.com",
+      "password": "maria123",
+      "createdAt": "2026-07-30T12:48:03.570Z",
+      "updatedAt": "2026-07-30T12:48:03.572Z"
+    },
+    {
+      "id": "user-fvbk5iip",
+      "username": "Pulkit",
+      "email": "pulkit2005sharma@gmail.com",
+      "password": "e756cb95672198894af4c6eddc030a66:beb9c7240544eb9e5bd957b1c39a8eed1b3b1a1df4851187127697965f7432b3733269cd777fcccd97daf94f954c0589f65b0a09ace4ec6269672f10aab713a1",
+      "createdAt": "2026-07-30T12:52:15.694Z",
+      "updatedAt": "2026-07-30T12:52:15.694Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "title": "Welcome to the feed",
+      "content": "This is your first post. Share your ideas and build momentum.",
+      "authorId": "user-1",
+      "createdAt": "2026-07-30T12:48:03.572Z",
+      "updatedAt": "2026-07-30T12:48:03.572Z"
+    },
+    {
+      "id": "post-kn3kn5af",
+      "title": "poihoph",
+      "content": "pijpin",
+      "authorId": "user-fvbk5iip",
+      "createdAt": "2026-07-30T13:06:23.331Z",
+      "updatedAt": "2026-07-30T13:06:23.331Z"
+    },
+    {
+      "id": "post-y1bm016v",
+      "title": "l",
+      "content": "lm",
+      "authorId": "user-fvbk5iip",
+      "createdAt": "2026-07-30T13:12:54.303Z",
+      "updatedAt": "2026-07-30T13:12:54.303Z"
+    }
+  ],
+  "likes": [],
+  "views": [
+    {
+      "id": "view-9fz4uofm",
+      "postId": "post-1",
+      "createdAt": "2026-07-30T13:00:14.020Z"
+    },
+    {
+      "id": "view-g4f8er01",
+      "postId": "post-1",
+      "createdAt": "2026-07-30T13:00:14.021Z"
+    },
+    {
+      "id": "view-t6wn77ww",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:06:59.079Z"
+    },
+    {
+      "id": "view-471tufzl",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:06:59.081Z"
+    },
+    {
+      "id": "view-lurihqpf",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:06.224Z"
+    },
+    {
+      "id": "view-j06oht5u",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:06.225Z"
+    },
+    {
+      "id": "view-o9b9hfpw",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:14.455Z"
+    },
+    {
+      "id": "view-skr84yh2",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:14.459Z"
+    },
+    {
+      "id": "view-47skz6b7",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:17.734Z"
+    },
+    {
+      "id": "view-dk0fa7a3",
+      "postId": "post-kn3kn5af",
+      "createdAt": "2026-07-30T13:07:17.735Z"
+    }
+  ]
+}
